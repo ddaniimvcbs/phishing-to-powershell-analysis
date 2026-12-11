@@ -1,6 +1,6 @@
 # Análisis de un correo de phishing: metodología y cadena de ataque
 
-En este repositorio, se analizará un correo que **se hace pasar por un Tribunal de Instancia en Madrid, España.** El reporte se ha notificado a **INCIBE** y diversas plataformas. Me encargaré de que cualquiera que termine de leer este repo, sepa **qué elementos maliciosos puede contener un correo,** si el dominio del cual nos llega el correo está siendo usado sin su consentimiento, entre otras metodologías de los atacantes.
+En este repositorio, se analizará un correo que **se hace pasar por un Tribunal de Instancia en Madrid, España.** El reporte se ha notificado a **INCIBE** y diversas plataformas. Me encargaré de que cualquiera que termine de leer este repo, sepa **qué elementos maliciosos puede contener un correo,** si el dominio del cual nos llega el correo es legítimo, o  puede estar  siendo usado sin su consentimiento, y diferentes metodologías de los atacantes.
 
 ## Cadena de ataque
 
