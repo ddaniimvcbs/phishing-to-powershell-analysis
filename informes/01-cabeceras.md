@@ -1,16 +1,32 @@
 # Análisis de las cabeceras
 
-Las cabeceras se han extraído mediante el archivo .eml original.
+Las cabeceras se han extraído del archivo .eml original.
 
-> SHA-256 del '.eml':** 'fc4442483b90101a6c8324129a0e8e912b8ff2e659ce9eeead486be6ebb2655b'
+> SHA-256 del '.eml': 'fc4442483b90101a6c8324129a0e8e912b8ff2e659ce9eeead486be6ebb2655b'
 
 
 ## Resultado de la extraccion de las cabeceras
 
-| Cabecera | Dominio/Dato                                              |
-| :------- | :-------------------------------------------------------- |
-| From     | `proveedores@grupogoodwill[.]com`                         |
-| Reply-to | `notificacionjudicial@forojugador[.]com`                  |
-|Subject   | `Envío de Citación Judicial Nº0745 - Documento Adjunto`   |
-|Date      | '19/11/2026 03:14'                                        |
-| X-Mailer | `Webmail IMAP Extractor Newsletter 6.18`                  |
+| Cabecera | Valor                                                     |
+| :------------------- | :-------------------------------------------------------- |
+| From                 | `proveedores@grupogoodwill[.]com`                         |
+| Reply-to             | `notificacionjudicial@forojugador[.]com`                  |
+|Subject               | `Envío de Citación Judicial Nº0745 - Documento Adjunto`   |
+|Date                  |  19/11/2026 03:14 UTC                                        |
+| X-Mailer             | `Webmail IMAP Extractor Newsletter 6.18`                  |
+|Authentication-Results| SPF=pass DKIM=pass DMARC=pass (p=NONE)
+
+
+
+Teniendo esta información, las anomalías en las cabeceras son las siguientes.
+
+### Anomalias detectadas: 
+
+1. El dominio de la cabecera "From" (proveedores@grupogoodwill[.]com)  es **totalmente diferente** al de la cabecera "Reply-to" (notificacionjudicial@forojugador[.]com).
+
+2.  El asunto presenta una urgencia (como en este caso, una citacion judicial) para que la victima preste atención máxima al correo y lo que pudiera contener.
+
+3.  La cabecera X-Mailer declara Webmail IMAP Extractor Newsletter 6.18, un software que no tiene nada que ver con un servicio de correo judicial.
+
+
+El correo supera las validaciones del dominio que aparece en el From, por lo que las cabeceras por sí solas no permiten saber si el envío fue legítimo. Para determinarlo haría falta información externa al .eml, como el registro del dominio o el acceso a la cuenta de envío.
