@@ -17,7 +17,7 @@ Las cabeceras se han extraído del archivo .eml original.
 |Authentication-Results| SPF=pass DKIM=pass DMARC=pass (p=NONE)                    |
 
 
-![Cabeceras del correo extraídas del .eml](../img/01-imagen-contenido-correo.png)
+![Cabeceras del correo extraídas del .eml](../evidencias/capturas/01-cabeceras-extraidas.png)
 
 
 
