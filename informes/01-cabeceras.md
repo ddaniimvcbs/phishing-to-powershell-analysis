@@ -17,7 +17,7 @@ Las cabeceras se han extraído del archivo .eml original.
 |Authentication-Results| SPF=pass DKIM=pass DMARC=pass (p=NONE)                    |
 
 
-
+![Cabeceras del correo](../capturas/01-cabeceras.png)
 
 
 Teniendo esta información, las anomalías en las cabeceras son las siguientes.
