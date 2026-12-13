@@ -22,7 +22,7 @@ Teniendo esta información, las anomalías en las cabeceras son las siguientes.
 
 ### Anomalias detectadas: 
 
-1. El dominio de la cabecera "From" (proveedores@grupogoodwill[.]com)  es **totalmente diferente** al de la cabecera "Reply-to" (notificacionjudicial@forojugador[.]com).
+1. 1. El dominio del From (`grupogoodwill[.]com`) no coincide con el del Reply-To (`forojugador[.]com`). Por sí solo no basta para considerarlo malicioso, pero aquí se suma a los demás indicios.
 
 2.  El asunto presenta una urgencia (como en este caso, una citacion judicial) para que la victima preste atención máxima al correo y lo que pudiera contener.
 
