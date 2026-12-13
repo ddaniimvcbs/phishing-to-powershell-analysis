@@ -28,5 +28,6 @@ Teniendo esta información, las anomalías en las cabeceras son las siguientes.
 
 3.  La cabecera X-Mailer declara Webmail IMAP Extractor Newsletter 6.18, un software que no tiene nada que ver con un servicio de correo judicial.
 
+Un From y un Reply-To con dominios distintos no es, por sí solo, un indicador de fraude: muchas organizaciones usan servicios externos para gestionar las respuestas. En este caso se combinan con otros indicios (asunto de urgencia, PDF cifrado y X-Mailer inusual), por lo que se considera una anomalía que merece revisión.
 
 El correo supera las validaciones del dominio que aparece en el From, por lo que las cabeceras por sí solas no permiten saber si el envío fue legítimo. Para determinarlo haría falta información externa al .eml, como el registro del dominio o el acceso a la cuenta de envío.
