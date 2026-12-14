@@ -25,3 +25,4 @@ Este es el conjunto de herramientas usadas para todos los analisis, y la descrip
 - `dig`: para consultar la resolución DNS del dominio.
 - `whois`: para consultar información sobre la IP y el ASN.
 - `urlscan.io`: para revisar las peticiones que aparecen asociadas a la página.
+- `Hybrid Analysis`: para ejecutar el enlance directo que apunta a `powershell.exe` (sandboxing).
