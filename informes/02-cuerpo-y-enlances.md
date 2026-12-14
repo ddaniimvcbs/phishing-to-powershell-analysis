@@ -1,9 +1,15 @@
 # Análisis cuerpo del correo
 
-- En el texto adjunto del contenido del correo, observamos un saludo inicial junto con el correo de la víctima (censurado) sin datos de ningun expediente sobre el expediente ni nada.
+![Imagen contenido del correo abierto en Gmail](../capturas/02-imagen-contenido-correo.png)
 
-- Aviso de una notificacion y "obliga" a abrir el pdf junto con la contraseña para verlo (clara urgencia, y evasion inicial del antivirus de el servidor de correo)
+El cuerpo es muy breve y no contiene datos verificables sobre el procedimiento:
 
-## PDF, y su contenido
+- Saludo genérico ("Estimado/a Sr./Sra.") sin nombre del destinatario ni número de expediente.
 
-Para extraer toda la informacion del pdf posible, nos apoyamos con las herramientas mencionadas en el 'README.md'.
+- Firma atribuida a un "Asistente de Juez" del "Tribunal de Justicia de Madrid", sin datos de contacto ni referencia al órgano.
+
+- Una única frase de notificación: "Notificación en adjunto".
+
+- La contraseña del PDF aparece en el propio cuerpo: `2119`. Así, el adjunto cifrado y la clave viajan en el mismo mensaje.
+
+Gmail clasifica el correo como spam y advierte de que contiene un adjunto cifrado que no puede analizar. El mensaje también presiona para abrir el archivo de inmediato, algo que se usa habitualmente para generar urgencia.
