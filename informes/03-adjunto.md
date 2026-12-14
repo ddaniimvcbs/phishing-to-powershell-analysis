@@ -46,4 +46,4 @@ Con el comando `pdfimages -all` para sacar una copia de la imagen previa del pdf
 ## WhoIs?
 El whois de esa IP la asigna a GoDaddy.
 
-![Imagen resultado whois de la ip privada](../capturas/04-captura-dig(2).png)
+![Imagen resultado whois de la ip privada](../capturas/04-captura-whois.png)
