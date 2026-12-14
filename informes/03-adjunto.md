@@ -8,6 +8,19 @@ El atacante mencionaba la contraseña del pdf en el propio cuerpo del correo, pe
 El atacante indica en el cuerpo del correo la contraseña `2119` para abrir el PDF. Para comprobarlo, se ejecutó `qpdf --show-encryption`, que muestra que el documento tiene cifrado pero sin contraseña de usuario (`User password =` vacío). Es decir, el PDF se abre sin necesidad de ninguna clave.
 
 
+
+
+
+Con el comando `pdfimages -all` para sacar una copia de la imagen previa del pdf:
+
+![Imagen del pdf](../capturas/imagen-pdf.png)
+
+- La imagen muestra la página del PDF descifrado. Simula una citación judicial electrónica del Ministerio de Justicia, con logotipo, tabla de expediente, fecha de audiencia y un botón "Consultar la citación". La anotación del enlace cubre la página, incluido el área del botón. El texto cita el "artículo 98.1 del Código de Procedimiento Civil", que no existe en España (la norma es la Ley de Enjuiciamiento Civil), y los teléfonos del pie no se han verificado.
+
+
+
+## Contenido oculto del PDF.
+
 A continuación se lanza el comando `qpdf --json archivo.pdf | grep -iE '/URI|/Rect|/Link|/OpenAction|/AA|/JS|/JavaScript|/Launch|/EmbeddedFile' -C 3`, en busca de:
 
 - URLs incrustadas.
@@ -24,16 +37,6 @@ A continuación se lanza el comando `qpdf --json archivo.pdf | grep -iE '/URI|/R
 
 ![Imagen informacion en json de qpdf del pdf](../capturas/03-Informacion-con-qpdf(2).png)
 
-
-
-
-Con el comando `pdfimages -all` para sacar una copia de la imagen previa del pdf:
-
-![Imagen del pdf](../capturas/imagen-pdf.png)
-
-- La imagen muestra la página del PDF descifrado. Simula una citación judicial electrónica del Ministerio de Justicia, con logotipo, tabla de expediente, fecha de audiencia y un botón "Consultar la citación". La anotación del enlace cubre la página, incluido el área del botón. El texto cita el "artículo 98.1 del Código de Procedimiento Civil", que no existe en España (la norma es la Ley de Enjuiciamiento Civil), y los teléfonos del pie no se han verificado.
-
-## Contenido oculto del PDF.
 
 - El PDF contiene un enlace oculto: una anotación `/Link` cuyo rectángulo (`/Rect`) ocupa casi toda la página, con el borde desactivado (`/Border [0 0 0]`). Por la estructura del objeto, cualquier clic en el documento debería activar la URL, aunque no se ha comprobado abriendo el archivo.
 
