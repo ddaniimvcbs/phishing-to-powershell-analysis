@@ -19,8 +19,6 @@ Este es el conjunto de herramientas usadas para todos los analisis, y la descrip
 - `qpdf`: para descifrar y comprobar la estructura del PDF.
 - `pdfinfo`: para consultar información y metadatos del PDF.
 - `pdftotext`: para extraer el texto del PDF.
-- `pdfimages`: para extraer las imágenes del PDF.
-- `ImageMagick identify`: para consultar las características de las imágenes.
 - `tesseract`: para reconocer el texto que estaba dentro de las imágenes.
 - `dig`: para consultar la resolución DNS del dominio.
 - `whois`: para consultar información sobre la IP y el ASN.
