@@ -1,6 +1,6 @@
 # Indicadores de compromiso (IOC)
 
-**Estado a la fecha de revisión:** [completar: activo / inactivo, con fecha]
+**Estado a la fecha de revisión:** 06/11/2026
  
 ## Cómo leer el riesgo
  
