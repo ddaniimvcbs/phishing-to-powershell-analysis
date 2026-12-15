@@ -44,9 +44,3 @@ A continuación se lanza el comando `qpdf --json archivo.pdf | grep -iE '/URI|/R
 
 ![Imagen IP inversa](../capturas/04-captura-dig.png)
 
-
-
-## WhoIs?
-El whois de esa IP la asigna a GoDaddy.
-
-![Imagen resultado whois de la ip privada](../capturas/04-captura-whois.png)
