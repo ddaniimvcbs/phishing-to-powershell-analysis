@@ -1,6 +1,6 @@
 # Análisis de un correo de phishing: metodología y cadena de ataque
 
-> **Estado:** repositorio en desarrollo. El análisis de la cadena de ataque y de la infraestructura está completo en lo que respecta a los artefactos conservados. Algunas etapas, como el contenido de la última carga (`/g1/ld1/`), no se han podido recuperar y se indican como pendientes.
+> **Estado:** repositorio en desarrollo. El análisis de la cadena de ataque y de la infraestructura está completo en un informe personal, solo falta trasladarlos a los diferentes apartados de informe del repo.
 
 En este repositorio se analiza un correo que **se hace pasar por un Tribunal de Instancia de Madrid, España**. El caso se ha notificado a **INCIBE** y a diversas plataformas.
 
