@@ -34,7 +34,7 @@
  
 | Valor | Tipo | Riesgo | Contexto |
 |---|---|---|---|
-| 46[.]252[.]196[.]10 | IP | Alto | A esta IP resuelve el host intermedio. Pertenece a GoDaddy (ASN AS20773) |
+| 46[.]252[.]196[.]10 | IP | Alto | A esta IP resuelve el host intermedio. Pertenece a GoDaddy (ASN AS21499) |
 | 73[.]161[.]133[.]176 | IP | Bajo-medio | Aparece en las cabeceras del correo. Probablemente es un equipo comprometido usado como relé, no infraestructura del atacante. Úsala como indicio, no la bloquees sin revisar antes |
 | 172[.]67[.]140[.]206 | IP | Bajo | Cloudflare, ligada al segundo dominio. Infraestructura compartida: bloquearla afecta a miles de sitios legítimos |
 | 104[.]21[.]9[.]6 | IP | Bajo | Cloudflare, ligada al segundo dominio. Infraestructura compartida: bloquearla afecta a miles de sitios legítimos |
