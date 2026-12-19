@@ -30,3 +30,6 @@ Sobre la copia descifrada `descifrado.pdf` se lanza el comando `qpdf --json desc
 - El enlace apunta a un hostname cuya parte final contiene una IP privada (`10.196.252.46`). Sin embargo, `dig` muestra que el hostname resuelve a la IP pública `46.252.196.10`. El análisis de esa infraestructura está en `04-infraestructura.md`.
 
 ![Resultado de dig sobre el hostname](../capturas/04-captura-dig.png)
+
+
+La anterior infraestructura se analiza en el siguiente archivo [04-infraestructura.md](04-infraestructura.md)
