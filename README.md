@@ -26,7 +26,6 @@ Estas son las herramientas empleadas en el análisis y su uso concreto:
 - `qpdf`: para descifrar y comprobar la estructura del PDF.
 - `pdfinfo`: para consultar información y metadatos del PDF.
 - `pdftotext`: para extraer el texto del PDF.
-- `tesseract`: para reconocer el texto que estaba dentro de las imágenes.
 - `dig`: para consultar la resolución DNS del dominio.
 - `whois`: para consultar información sobre la IP y el ASN.
 - `urlscan.io`: para revisar las peticiones asociadas a la página, con un User-Agent de Linux.
