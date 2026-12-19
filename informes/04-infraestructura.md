@@ -7,8 +7,6 @@ Cabe mencionar que el equipo desde el que se hacen todas las pruebas tiene como 
 
 
 ## WhoIs
-
-
 La IP asociada al hostname figura en el WhoIs a nombre de GoDaddy, con ASN `AS21499`.
 
 
@@ -22,7 +20,6 @@ La IP asociada al hostname figura en el WhoIs a nombre de GoDaddy, con ASN `AS21
 
 
 ## Escaneo en urlscan.io con User-Agent Linux
-
 
 Se envió a urlscan.io la raíz del host (`http://10.196.252.46.host.secureserver.net/`) con un User-Agent de Linux. Los resultados fueron:
 
@@ -46,3 +43,12 @@ Se envió a urlscan.io la raíz del host (`http://10.196.252.46.host.secureserve
 
 
 4. Al escanear la raíz sin el parámetro `validaruser`, la página pasa por `check.php` y termina en `vendas.html`, dentro del mismo host. La captura no permite saber si el factor decisivo fue el User-Agent, la ausencia del parámetro o ambos.
+
+
+Para comprobar esto último, se intenta cargar el recurso `check.php`con urlscan.io:
+
+![Captura pantalla cargar check.php](../capturas/resultado_cargar_check.png)
+
+El servidor responde {"status":"bad","reason":"BAD_METHOD"}. Esto no permite saber si el User-Agent influye: check.php solo acepta POST y rechaza la petición antes de revisar cualquier otro dato. Para comprobarlo habría que repetir el POST que hace la página. No se ha hecho, para no interactuar con el servidor de forma activa.
+
+El comportamiento de la ruta `/pdf/` y de la página de verificación, así como las respuestas de `check.php`, se describen en [05-cadena-web.md](05-cadena-web.md).
