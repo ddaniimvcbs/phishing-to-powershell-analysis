@@ -13,3 +13,5 @@ El cuerpo es muy breve y no contiene datos verificables sobre el procedimiento:
 - La contraseña del PDF aparece en el propio cuerpo: `2119`. Así, el adjunto cifrado y la clave viajan en el mismo mensaje.
 
 Gmail clasifica el correo como spam y advierte de que contiene un adjunto cifrado que no puede analizar. El mensaje también presiona para abrir el archivo de inmediato, algo que se usa habitualmente para generar urgencia.
+
+El PDF adjunto y su contenido se analizan en [03-adjunto.md](03-adjunto.md)
