@@ -36,7 +36,7 @@ Se envió a urlscan.io la raíz del host (`http://10.196.252.46.host.secureserve
 ![Captura pantalla preview de la pág](../capturas/06-captura-urlscan.io-previewpag.png)
 
 
-3. La vista previa muestra que el contenido solo está disponible desde un ordenador de escritorio. Las peticiones HTTP muestran una llamada a `check.php` que responde antes de cargar `vendas.html`. Esto hace sospechar que el sitio filtra a los visitantes según el entorno, aunque el escaneo no muestra el criterio exacto que usa el servidor.
+3. La vista previa muestra que el contenido solo está disponible desde un ordenador de escritorio. Las peticiones HTTP muestran una llamada a `check.php` que responde antes de cargar `vendas.html`. Esto hace sospechar que el sitio filtra a los visitantes según el entorno, aunque el escaneo no muestra el criterio exacto que usa el servidor (ver a continuación):
 
 
 ![Captura pantalla peticiones http de la pág](../capturas/07-captura-peticioneshttp.png)
