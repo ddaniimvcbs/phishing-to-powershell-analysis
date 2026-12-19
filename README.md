@@ -34,11 +34,11 @@ Estas son las herramientas empleadas en el análisis y su uso concreto:
 
 ## Estructura del repositorio
 
-- `informe/`: análisis detallado por secciones.
-- `iocs/`: indicadores de compromiso, con su nivel de riesgo.
-- `muestras/`: artefactos del caso, protegidos con contraseña.
-- `scripts/`: scripts utilizados durante el análisis.
-- `capturas/`: capturas de pantalla citadas en los informes.
+- [`informes/`](informes/): análisis detallado por secciones.
+- [`iocs/`](iocs/): indicadores de compromiso, con su nivel de riesgo.
+- [`muestras/`](muestras/): artefactos del caso, protegidos con contraseña.
+- [`scripts/`](scripts/): scripts utilizados durante el análisis.
+- [`capturas/`](capturas/): capturas de pantalla citadas en los informes.
 
 ## Aviso sobre las muestras
 
