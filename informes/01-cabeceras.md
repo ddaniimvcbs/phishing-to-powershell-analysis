@@ -36,4 +36,4 @@ Un From y un Reply-To con dominios distintos no es, por sí solo, un indicador d
 
 El correo supera las validaciones del dominio que aparece en el From, por lo que las cabeceras por sí solas no permiten saber si el envío fue legítimo. Para determinarlo haría falta información externa al .eml, como el registro del dominio o el acceso a la cuenta de envío.
 
-El cuerpo del correo, el pdf y los contenidos ocultos de este último, continúan en [02-cuerpo-y-enlances.md](02-cuerpo-y-enlances.md.md)
+El cuerpo del correo, el pdf y los contenidos ocultos de este último, continúan en [02-cuerpo-y-enlances.md](02-cuerpo-y-enlances.md)
